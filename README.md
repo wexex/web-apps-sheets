@@ -1,9 +1,8 @@
 # Web de venta de apps de Google Sheets
 
-Página de presentación de **apps y automatizaciones en Google Sheets** (avisos, inventario, cuentas). Los pedidos se contratan desde las plataformas (botones a Fiverr y Workana), y hay un enlace a nuestra web de desarrollo.
+Página de presentación de **apps y automatizaciones en Google Sheets** (avisos, inventario, cuentas). Los pedidos se contratan desde las plataformas (botones a Fiverr, Workana y PeoplePerHour).
 
 🔗 Ver la web: https://wexex.github.io/web-apps-sheets/
-➡️ Contacto y pedidos: https://wexex.github.io/web-desarrollo-web/#contacto
 
 ## Qué incluye
 
@@ -12,7 +11,7 @@ Página de presentación de **apps y automatizaciones en Google Sheets** (avisos
 | Presentación | Qué se puede automatizar en una hoja |
 | Catálogo con filtros | Ejemplos por tipo: avisos, inventario y cuentas |
 | Precio de partida | Importe orientativo |
-| Contacto por redirección | Lleva a la web de desarrollo |
+| Contacto por plataformas | Botones a Fiverr, Workana y PeoplePerHour |
 
 ## Ideas de apps que se pueden ofrecer
 
