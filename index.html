@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apps de Google Sheets para tu negocio</title>
+<meta name="description" content="Apps y automatizaciones en Google Sheets: avisos, inventario y hojas que se actualizan solas.">
+<style>
+  :root { --color: #0f9d58; --oscuro: #12281c; --suave: #566a5f; --claro: #eef8f2; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: system-ui, "Segoe UI", Roboto, sans-serif; color: var(--oscuro); line-height: 1.55; }
+  .aviso { background: #fff4d6; color: #7a5a00; text-align: center; font-size: 13px; padding: 8px; }
+  header { max-width: 1000px; margin: auto; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; }
+  .marca { font-weight: 800; color: var(--color); }
+  header a.enlace { color: var(--oscuro); text-decoration: none; font-size: 14px; }
+  .hero { text-align: center; padding: 70px 24px 60px; background: linear-gradient(180deg, var(--claro), #fff); }
+  .hero h1 { font-size: clamp(28px, 5vw, 44px); margin: 0 0 14px; }
+  .hero p { color: var(--suave); font-size: 18px; max-width: 640px; margin: 0 auto 26px; }
+  .boton { display: inline-block; background: var(--color); color: #fff; padding: 14px 26px; border-radius: 8px; text-decoration: none; font-weight: 600; }
+  section { max-width: 1000px; margin: auto; padding: 52px 24px; }
+  h2 { text-align: center; margin: 0 0 28px; font-size: 28px; }
+  .rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+  .tarjeta { border: 1px solid #dfece4; border-radius: 12px; padding: 22px; }
+  .tarjeta h3 { margin: 0 0 8px; }
+  .tarjeta p { margin: 0 0 10px; color: var(--suave); font-size: 15px; }
+  .etiqueta { display: inline-block; background: var(--claro); color: var(--color); font-size: 13px; font-weight: 600; padding: 3px 10px; border-radius: 99px; }
+  .filtros { text-align: center; margin-bottom: 22px; }
+  .filtros button { border: 1px solid #cfe3d7; background: #fff; border-radius: 99px; padding: 8px 16px; margin: 3px; cursor: pointer; font-size: 14px; }
+  .filtros button.activo { background: var(--color); color: #fff; border-color: var(--color); }
+  .oculta { display: none; }
+  .contacto { background: var(--oscuro); color: #fff; max-width: none; text-align: center; }
+  .contacto .boton { background: #fff; color: var(--oscuro); }
+  footer { text-align: center; color: var(--suave); font-size: 13px; padding: 22px; }
+</style>
+</head>
+<body>
+<div class="aviso">⚠️ Web en construcción: textos y precios orientativos.</div>
+
+<header>
+  <div class="marca">Apps de Sheets</div>
+  <a class="enlace" href="https://wexex.github.io/web-desarrollo-web/">Ver nuestra web de desarrollo →</a>
+</header>
+
+<div class="hero">
+  <h1>Tu hoja de cálculo, trabajando por ti</h1>
+  <p>Avisos, inventario y paneles que se actualizan solos en Google Sheets. Sin instalar nada y sin cambiar tu forma de trabajar.</p>
+  <a class="boton" href="https://wexex.github.io/web-desarrollo-web/#contacto">Pedir presupuesto</a>
+</div>
+
+<section id="apps">
+  <h2>Qué podemos montarte</h2>
+  <div class="filtros" id="filtros">
+    <button class="activo" data-f="todas">Todas</button>
+    <button data-f="avisos">Avisos</button>
+    <button data-f="stock">Inventario</button>
+    <button data-f="cuentas">Cuentas</button>
+  </div>
+  <div class="rejilla" id="lista">
+    <div class="tarjeta" data-t="avisos"><span class="etiqueta">Avisos</span><h3>Recordatorios por email</h3><p>Te avisa cuando algo caduca, vence o toca revisar.</p></div>
+    <div class="tarjeta" data-t="stock"><span class="etiqueta">Inventario</span><h3>Control de stock</h3><p>Alerta de stock bajo y listados de pedido automáticos.</p></div>
+    <div class="tarjeta" data-t="cuentas"><span class="etiqueta">Cuentas</span><h3>Ingresos y gastos</h3><p>Resumen mensual y gráficos a partir de lo que apuntas.</p></div>
+    <div class="tarjeta" data-t="cuentas"><span class="etiqueta">Cuentas</span><h3>Presupuestos y facturas</h3><p>Rellena el documento solo con los datos de una fila.</p></div>
+    <div class="tarjeta" data-t="avisos"><span class="etiqueta">Avisos</span><h3>Formularios a hoja</h3><p>Lo que envían tus clientes llega ordenado a tu hoja.</p></div>
+    <div class="tarjeta" data-t="stock"><span class="etiqueta">Inventario</span><h3>Arreglo de hojas</h3><p>Corregimos fórmulas rotas y hojas que van lentas.</p></div>
+  </div>
+</section>
+
+<section style="text-align:center">
+  <h2>Precio de partida</h2>
+  <p style="font-size:30px;font-weight:800;color:var(--color);margin:0">desde 45 €</p>
+  <p style="color:var(--suave)">Presupuesto cerrado antes de empezar. Si no lo ves claro, no pagas.</p>
+</section>
+
+<section class="contacto">
+  <h2>¿Lo hablamos?</h2>
+  <p>Los encargos se gestionan desde nuestra web de desarrollo.</p>
+  <a class="boton" href="https://wexex.github.io/web-desarrollo-web/#contacto">Ir a contacto</a>
+</section>
+
+<footer>© <span id="anio"></span> · Apps de Google Sheets</footer>
+<script>
+document.getElementById("anio").textContent = new Date().getFullYear();
+const botones = document.querySelectorAll("#filtros button");
+botones.forEach(b => b.addEventListener("click", () => {
+  botones.forEach(x => x.classList.toggle("activo", x === b));
+  document.querySelectorAll("#lista .tarjeta").forEach(t =>
+    t.classList.toggle("oculta", b.dataset.f !== "todas" && t.dataset.t !== b.dataset.f));
+}));
+</script>
+</body>
+</html>
